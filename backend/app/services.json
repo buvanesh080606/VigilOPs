@@ -1,0 +1,56 @@
+{
+  "DATABASE": [
+    {
+      "name": "Payment Gateway API",
+      "criticality": "P1 - CRITICAL",
+      "users_affected": 42000,
+      "revenue_risk_hr": "$24,500"
+    },
+    {
+      "name": "User Authentication Portal",
+      "criticality": "P1 - CRITICAL",
+      "users_affected": 85000,
+      "revenue_risk_hr": "$18,000"
+    },
+    {
+      "name": "Order Management System",
+      "criticality": "P2 - HIGH",
+      "users_affected": 18500,
+      "revenue_risk_hr": "$12,200"
+    },
+    {
+      "name": "Analytics & Reporting",
+      "criticality": "P3 - MEDIUM",
+      "users_affected": 3200,
+      "revenue_risk_hr": "$800"
+    }
+  ],
+  "SERVER-01": [
+    {
+      "name": "Payment Gateway API",
+      "criticality": "P1 - CRITICAL",
+      "users_affected": 21000,
+      "revenue_risk_hr": "$12,250"
+    },
+    {
+      "name": "Customer Support Dashboard",
+      "criticality": "P3 - MEDIUM",
+      "users_affected": 1400,
+      "revenue_risk_hr": "$400"
+    }
+  ],
+  "SERVER-02": [
+    {
+      "name": "User Authentication Portal",
+      "criticality": "P1 - CRITICAL",
+      "users_affected": 42500,
+      "revenue_risk_hr": "$9,000"
+    },
+    {
+      "name": "Mobile API Endpoint",
+      "criticality": "P2 - HIGH",
+      "users_affected": 34000,
+      "revenue_risk_hr": "$6,500"
+    }
+  ]
+}
